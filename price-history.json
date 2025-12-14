@@ -1,0 +1,106 @@
+{
+    "lastUpdated": "2024-12-14",
+    "currency": "TRY",
+    "priceHistory": [
+        {
+            "date": "Ekim 2025",
+            "price": 98.00,
+            "reason": "Son Büyük Zam (+5 TL)"
+        },
+        {
+            "date": "Temmuz 2025",
+            "price": 90.00,
+            "reason": "Yarı Yıl Zammı (JTI Öncü)"
+        },
+        {
+            "date": "Ocak 2025",
+            "price": 75.00,
+            "reason": "ÖTV & Maktu Vergi Artışı"
+        },
+        {
+            "date": "Eylül 2024",
+            "price": 75.00,
+            "reason": "Sonbahar Zammı (+3-4 TL)"
+        },
+        {
+            "date": "Ağustos 2024",
+            "price": 72.00,
+            "reason": "ÖTV Zammı"
+        },
+        {
+            "date": "Nisan 2024",
+            "price": 65.00,
+            "reason": "Büyük Ara Zam (+9 TL)"
+        },
+        {
+            "date": "Ocak 2024",
+            "price": 55.57,
+            "reason": "Yeni Yıl Zammı (TÜİK Verisi)"
+        },
+        {
+            "date": "Kasım 2023",
+            "price": 52.00,
+            "reason": "Yıl Sonu Düzenlemesi"
+        },
+        {
+            "date": "Ağustos 2023",
+            "price": 47.50,
+            "reason": "Maliyet Zammı"
+        },
+        {
+            "date": "Temmuz 2023",
+            "price": 45.00,
+            "reason": "ÖTV Artışı (+5 TL)"
+        },
+        {
+            "date": "Haziran 2023",
+            "price": 41.00,
+            "reason": "Seçim Sonrası Kur Zammı"
+        },
+        {
+            "date": "Ocak 2023",
+            "price": 36.00,
+            "reason": "Yeni Yıl Zammı (+4 TL)"
+        },
+        {
+            "date": "Kasım 2022",
+            "price": 31.00,
+            "reason": "Yıl Sonu Zammı"
+        },
+        {
+            "date": "Temmuz 2022",
+            "price": 29.50,
+            "reason": "ÜFE Endeksli ÖTV Zammı"
+        },
+        {
+            "date": "Nisan 2022",
+            "price": 25.00,
+            "reason": "Ara Dönem Zammı"
+        },
+        {
+            "date": "Ocak 2022",
+            "price": 23.07,
+            "reason": "ÖTV Zammı (+4 TL)"
+        },
+        {
+            "date": "Aralık 2021",
+            "price": 18.50,
+            "reason": "Kur Krizi Fiyatlaması"
+        },
+        {
+            "date": "Ekim 2021",
+            "price": 17.50,
+            "reason": "Maliyet Zammı (İlk Kırılma)"
+        },
+        {
+            "date": "Ocak 2021",
+            "price": 15.51,
+            "reason": "Rekabet Kaynaklı Fiyat İndirimi"
+        },
+        {
+            "date": "Ocak 2020",
+            "price": 16.24,
+            "reason": "Yeni Yıl Vergi Düzenlemesi"
+        }
+    ]
+}
